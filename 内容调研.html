@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 巴西TikTok箱包市场深度调研与真实视频投流报告</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Chosen Palette: 商务专业风 - 背景: slate-50, 主色调: indigo-600, 辅色调: emerald-500, 警告色: rose-500, 流媒体暗黑: slate-900 -->
+    <!-- Application Structure Plan: 
+         大满贯结构：
+         1. 宏观价格带 -> 2. 流量与投流溯源 (双饼图) -> 3. 本地化场景洞察 (Tabs) -> 4. Top 10 视觉与包装密码 (卡片) -> 5. 评论痛爽点 (词云+雷达图) -> 6. 真实视频竞品拆解 (全息模拟器，直连本地MP4) -> 7. 落地策略。
+         完全满足所有分析维度，是信息量最全、展示最震撼的版本。
+    -->
+    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+    <style>
+        .chart-container { position: relative; width: 100%; max-width: 600px; margin-left: auto; margin-right: auto; height: 300px; max-height: 400px; }
+        @media (min-width: 768px) { .chart-container { height: 350px; } }
+        .pie-chart-container { position: relative; width: 100%; max-width: 400px; margin-left: auto; margin-right: auto; height: 250px; }
+        .hide-scroll::-webkit-scrollbar { display: none; }
+        .hide-scroll { -ms-overflow-style: none; scrollbar-width: none; }
+        .glass-card { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); border: 1px solid rgba(226, 232, 240, 0.8); }
+        .tab-active { border-bottom: 2px solid #4f46e5; color: #4f46e5; font-weight: 600; background-color: #f8fafc; }
+        .product-item-active { background-color: #eef2ff; border-left: 4px solid #4f46e5; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); }
+        .animate-fade-in { animation: fadeIn 0.4s ease-out forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .hover-lift { transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
+        .hover-lift:hover { transform: translateY(-5px); box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased leading-relaxed selection:bg-indigo-200 selection:text-indigo-900">
+
+    <nav class="sticky top-0 z-50 glass-card shadow-sm px-6 py-4 flex justify-between items-center">
+        <div class="text-xl font-bold text-indigo-900 tracking-tight flex items-center gap-2">
+            <span class="text-2xl">🛍️</span> MarketPulse 大满贯版
+        </div>
+        <div class="hidden lg:flex space-x-4 text-sm font-medium text-slate-600">
+            <a href="#market" class="hover:text-indigo-600 transition-colors">大盘价格带</a>
+            <a href="#traffic" class="hover:text-indigo-600 transition-colors">流量投流</a>
+            <a href="#consumer" class="hover:text-indigo-600 transition-colors">本地场景</a>
+            <a href="#top10" class="hover:text-indigo-600 transition-colors">视觉密码</a>
+            <a href="#reviews" class="hover:text-indigo-600 transition-colors">数据痛点</a>
+            <a href="#products" class="hover:text-indigo-600 transition-colors font-bold text-indigo-500">真实视频拆解</a>
+            <a href="#strategy" class="hover:text-indigo-600 transition-colors">策略方案</a>
+        </div>
+    </nav>
+
+    <header class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+        <div class="text-center max-w-4xl mx-auto">
+            <span class="inline-block py-1 px-3 rounded-full bg-indigo-100 text-indigo-800 text-xs font-bold mb-4">全维度洞察：数据 + 投流分析 + 视觉拆解 + 本地化</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 leading-tight">TikTok巴西区 <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-purple-600">女包赛道</span> 选品与投流全景报告</h1>
+            <p class="text-lg text-slate-600 mb-10">这是最全的信息汇总：基于最新销量榜单、31851条有效归因订单、达人投流消耗比，融合本地消费心理学与Top10视觉密码，并附带最直观的真实本地短视频播放能力。</p>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 mt-4">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center hover-lift">
+                <div class="text-3xl mb-2">🔥</div>
+                <div class="text-sm text-slate-500 mb-1">Top1 单品月销量</div>
+                <div class="text-2xl font-bold text-slate-800">9,292 件</div>
+                <div class="text-xs text-emerald-500 mt-1 font-medium">极致性价比引流王者</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center hover-lift">
+                <div class="text-3xl mb-2">🎬</div>
+                <div class="text-sm text-slate-500 mb-1">单视频最高播放量</div>
+                <div class="text-2xl font-bold text-slate-800">370万 次</div>
+                <div class="text-xs text-indigo-500 mt-1 font-medium">沉浸式评测极易爆量</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center hover-lift">
+                <div class="text-3xl mb-2">💸</div>
+                <div class="text-sm text-slate-500 mb-1">带货核心驱动力</div>
+                <div class="text-2xl font-bold text-slate-800">达人投流 ADS</div>
+                <div class="text-xs text-amber-500 mt-1 font-medium">爆款高度依赖投流放大</div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center justify-center hover-lift">
+                <div class="text-3xl mb-2">⚠️</div>
+                <div class="text-sm text-slate-500 mb-1">第一大退货导火索</div>
+                <div class="text-2xl font-bold text-rose-600">Alça Estourou</div>
+                <div class="text-xs text-rose-400 mt-1">承重引发肩带断裂客诉</div>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 space-y-20 md:space-y-28">
+
+        <!-- 大盘与价格带 -->
+        <section id="market" class="scroll-mt-24">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span>📈</span> 一、宏观市场与价格带弹性解析</h2>
+                <p class="text-slate-600 max-w-4xl">TikTok具有强烈的“冲动消费”特征。极致低价包揽了最高销量，但中高客单价商品同样能创造惊人的利润池。</p>
+            </div>
+            
+            <div class="bg-white rounded-3xl p-6 md:p-8 shadow-sm border border-slate-100">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+                    <div class="w-full flex justify-center">
+                        <div class="chart-container w-full">
+                            <canvas id="priceBandChart"></canvas>
+                        </div>
+                    </div>
+                    <div class="space-y-5">
+                        <div class="p-5 bg-slate-50 rounded-xl border-l-4 border-slate-400 hover-lift">
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="font-bold text-lg text-slate-800">R$20 - R$35 (入门引流带)</h3>
+                                <span class="bg-slate-200 text-slate-700 text-xs px-2 py-1 rounded font-bold">走量王者</span>
+                            </div>
+                            <p class="text-sm text-slate-600">包含月销9000+的爆款。主打快时尚。<strong>逻辑：</strong>极致冲动下单，心理预期低。但这区间抱怨“无内衬(sem forro)”是重灾区。</p>
+                        </div>
+                        <div class="p-5 bg-indigo-50 rounded-xl border-l-4 border-indigo-600 transform md:scale-105 shadow-md relative">
+                            <div class="absolute -top-3 -right-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-sm">核心红利区</div>
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="font-bold text-lg text-indigo-900">R$35 - R$60 (中端爆款带)</h3>
+                            </div>
+                            <p class="text-sm text-indigo-700">最佳性价比平衡点(Custo-benefício)。消费者愿意为容量和质量买单，是卖家提升复购率(LTV)的主阵地。</p>
+                        </div>
+                        <div class="p-5 bg-emerald-50 rounded-xl border-l-4 border-emerald-500 hover-lift">
+                            <div class="flex justify-between items-center mb-1">
+                                <h3 class="font-bold text-lg text-emerald-900">R$60 - R$80+ (品质溢价带)</h3>
+                                <span class="bg-emerald-200 text-emerald-800 text-xs px-2 py-1 rounded font-bold">高利润</span>
+                            </div>
+                            <p class="text-sm text-emerald-800">满足白领阶层的“大牌平替”心理。单月产出极高GMV。极度厌恶物流导致的“包装压扁(Amassado)”。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 流量与投流溯源 -->
+        <section id="traffic" class="scroll-mt-24">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span>🧭</span> 二、流量与投流溯源：短视频如何驱动销量引擎？</h2>
+                <p class="text-slate-600 max-w-4xl">深挖Top榜单数据，我们发现了头部卖家标准的起盘三板斧：“广撒网建联达人视频” -> “初筛赛马看互动率” -> “挑出优质素材重金广告买量(ADS)”。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 flex flex-col hover-lift">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 text-center">爆款订单渠道归因占比</h3>
+                    <p class="text-xs text-slate-500 text-center mb-4">达人带货 (53.8%) 占据核心驱动力</p>
+                    <div class="pie-chart-container flex-grow mt-2">
+                        <canvas id="trafficChannelChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 flex flex-col hover-lift">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 text-center">达人短视频流量结构拆解</h3>
+                    <p class="text-xs text-slate-500 text-center mb-4">自然流测款，投流广告(ADS)重金放大</p>
+                    <div class="pie-chart-container flex-grow mt-2">
+                        <canvas id="trafficAdsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 本地化场景 -->
+        <section id="consumer" class="scroll-mt-24">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span>🚶‍♀️</span> 三、深度本地化：生活习惯与评论原声</h2>
+                <p class="text-slate-600 max-w-4xl">不懂当地女性的生活习惯就会踩坑。我们将社会学洞察与真实葡萄牙语评论结合，还原真实的三个核心消费场景。</p>
+            </div>
+
+            <div class="bg-white rounded-3xl shadow-sm border border-slate-100 overflow-hidden">
+                <div class="flex flex-col sm:flex-row border-b border-slate-200" id="scenario-tabs">
+                    <button class="flex-1 py-4 px-2 text-center text-sm md:text-base font-medium tab-active transition-colors" data-target="commute">
+                        🚌 “牛马”通勤族 (防盗与大容量)
+                    </button>
+                    <button class="flex-1 py-4 px-2 text-center text-sm md:text-base font-medium text-slate-500 hover:bg-slate-50 transition-colors" data-target="party">
+                        ✨ 颜值平替党 (看起来要显贵)
+                    </button>
+                    <button class="flex-1 py-4 px-2 text-center text-sm md:text-base font-medium text-slate-500 hover:bg-slate-50 transition-colors" data-target="fail">
+                        📦 履约灾难区 (退款真凶)
+                    </button>
+                </div>
+
+                <div class="p-6 md:p-8">
+                    <!-- 场景 1: 通勤 -->
+                    <div id="scenario-commute" class="scenario-content animate-fade-in grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-800 mb-4">装下整个世界，还要防公交扒手</h3>
+                            <ul class="space-y-5">
+                                <li class="flex gap-3 items-start">
+                                    <span class="text-2xl mt-1">🍱</span>
+                                    <div>
+                                        <strong class="block text-slate-800 text-lg">带饭与热带阵雨文化</strong>
+                                        <span class="text-slate-600 text-sm mt-1 block">巴西白领经常自带午餐，且热带多阵雨需带伞。这使得“超级能装 (Muito Espaçosa)”成为第一诉求。</span>
+                                    </div>
+                                </li>
+                                <li class="flex gap-3 items-start">
+                                    <span class="text-2xl mt-1">💥</span>
+                                    <div>
+                                        <strong class="block text-slate-800 text-lg">包越重，肩带越容易成致命伤</strong>
+                                        <span class="text-slate-600 text-sm mt-1 block">装满水杯、饭盒后，劣质肩带瞬间拉胯，成为最集中的1星差评原因。</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="bg-indigo-50 rounded-2xl p-6 border border-indigo-100 shadow-inner">
+                            <div class="font-bold text-indigo-900 mb-3 border-b border-indigo-200 pb-2">💡 卖家行动点</div>
+                            <div class="space-y-3 text-sm text-indigo-800">
+                                <p>✅ 必须带拉链闭合。敞口托特包在巴西缺乏安全感（防盗）。</p>
+                                <p>✅ <strong>加固肩带是核心卖点！</strong> 短视频中加入暴力拉扯肩带的承重测试。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 场景 2 -->
+                    <div id="scenario-party" class="scenario-content hidden animate-fade-in grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-800 mb-4">颜值即正义的“平替审美”</h3>
+                            <ul class="space-y-5">
+                                <li class="flex gap-3 items-start">
+                                    <span class="text-2xl mt-1">✨</span>
+                                    <div>
+                                        <strong class="block text-slate-800 text-lg">只要好看，可以容忍容量小</strong>
+                                        <span class="text-slate-600 text-sm mt-1 block">派对包群体只要实物闪耀、上镜好看，不会对容量有苛求。</span>
+                                    </div>
+                                </li>
+                                <li class="flex gap-3 items-start">
+                                    <span class="text-2xl mt-1">🧵</span>
+                                    <div>
+                                        <strong class="block text-slate-800 text-lg">不可触碰的“地摊货”红线</strong>
+                                        <span class="text-slate-600 text-sm mt-1 block">哪怕只卖30雷亚尔，如果没有内衬（露出PU反面），依然会被骂廉价。</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="bg-fuchsia-50 rounded-2xl p-6 border border-fuchsia-100 shadow-inner">
+                            <div class="font-bold text-fuchsia-900 mb-3 border-b border-fuchsia-200 pb-2">💡 卖家行动点</div>
+                            <div class="space-y-3 text-sm text-fuchsia-800">
+                                <p>✅ 只要是卖外观的包，哪怕加最便宜的化纤内衬，也能让感知价值极大提升。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 场景 3 -->
+                    <div id="scenario-fail" class="scenario-content hidden animate-fade-in grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+                        <div>
+                            <h3 class="text-2xl font-bold text-slate-800 mb-4">毁掉爆款的低级失误</h3>
+                            <ul class="space-y-5">
+                                <li class="flex gap-3 items-start">
+                                    <span class="text-2xl mt-1">📦</span>
+                                    <div>
+                                        <strong class="block text-slate-800 text-lg">硬挺版型的包装灾难</strong>
+                                        <span class="text-slate-600 text-sm mt-1 block">高客单价包多为定型包，长途运输中极易产生不可逆的死褶(Amassado)。</span>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="bg-rose-50 rounded-2xl p-6 border border-rose-100 shadow-inner">
+                            <div class="font-bold text-rose-900 mb-3 border-b border-rose-200 pb-2">💡 卖家行动点</div>
+                            <div class="space-y-3 text-sm text-rose-800">
+                                <p>✅ <strong>绝对红线：</strong> 发定型包内部必须塞气袋定型。省几毛钱包装费会换来极高退货率。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top 10 视觉密码 -->
+        <section id="top10" class="scroll-mt-24">
+            <div class="mb-8 flex items-center gap-3">
+                <span class="text-3xl">👁️</span>
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-1">四、Top 10 商品卡视觉与包装密码</h2>
+                    <p class="text-slate-600">既然商品卡承接了近44%的销量，商品卡的视觉呈现就是重中之重。为您总结出最具转化率的“视觉规律”。</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover-lift group">
+                    <div class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">🖼️</div>
+                    <h3 class="font-bold text-lg text-slate-800 mb-2">主图的“尺寸锚点”</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">首图塞入手机或矿泉水瓶充当比例锚点，完美解决由于文化差异导致的“实物显小”差评。</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover-lift group">
+                    <div class="w-12 h-12 bg-fuchsia-100 text-fuchsia-600 rounded-xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">🎁</div>
+                    <h3 class="font-bold text-lg text-slate-800 mb-2">Kit 组货模式</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">“大包+零钱包+毛绒挂件”。下沉市场对性价比极度敏感，增加几块钱配件能让点击率翻倍。</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover-lift group">
+                    <div class="w-12 h-12 bg-emerald-100 text-emerald-600 rounded-xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">🎨</div>
+                    <h3 class="font-bold text-lg text-slate-800 mb-2">稳健的“爆款色谱”</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">通勤包绝对安全色是 Preto(黑) 和 Bege(米色)。派对包用 Prata(银色) 收割。切忌引入过多边缘色。</p>
+                </div>
+                <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm hover-lift group">
+                    <div class="w-12 h-12 bg-sky-100 text-sky-600 rounded-xl flex items-center justify-center text-2xl mb-4 group-hover:scale-110 transition-transform">🔤</div>
+                    <h3 class="font-bold text-lg text-slate-800 mb-2">SEO 黄金标题公式</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">堆砌搜索词：[包型] + [属性(Impermeável)] + [背法(Transversal)] + [营销词(Linda)]。迎合本地搜索习惯。</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 评论词云与雷达 -->
+        <section id="reviews" class="scroll-mt-24">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span>📊</span> 五、大数据特征提取：决定视频与商品卡转化率的核心因子</h2>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 flex flex-col hover-lift">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 text-center">用户正负面情绪高频词汇</h3>
+                    <div class="chart-container flex-grow mt-4">
+                        <canvas id="sentimentChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-white rounded-3xl p-6 shadow-sm border border-slate-100 flex flex-col hover-lift">
+                    <h3 class="text-xl font-bold text-slate-800 mb-2 text-center">核心展现诉求雷达图</h3>
+                    <div class="chart-container flex-grow mt-4">
+                        <canvas id="radarChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 真实竞品拆解 + 短视频真实播放界面 -->
+        <section id="products" class="scroll-mt-24">
+            <div class="mb-8 flex items-center justify-between flex-wrap gap-4">
+                <div>
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span>🎬</span> 六、真实头部投流视频创意深度拆解 <span class="bg-rose-100 text-rose-600 text-sm px-2 py-1 rounded ml-2 font-bold animate-pulse">支持播放</span></h2>
+                    <p class="text-slate-600 max-w-4xl">在右侧的手机模拟器中，<strong>直接自动播放您提供的 4 个真实爆款视频</strong>。结合我们在后台抓取到的真实点赞、播放量数据以及达人话术，教您一比一复刻爆量模版。</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-0 bg-white rounded-3xl border border-slate-200 shadow-xl overflow-hidden min-h-[650px]">
+                <!-- 左侧商品列表 -->
+                <div class="w-full lg:w-1/3 flex flex-col bg-slate-50 border-b lg:border-b-0 lg:border-r border-slate-200" id="product-list">
+                    <!-- JS动态注入 -->
+                </div>
+
+                <!-- 右侧详情与视频展示 -->
+                <div class="w-full lg:w-2/3 p-6 md:p-8 relative bg-white" id="product-details">
+                    <!-- JS动态注入 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 落地策略 -->
+        <section id="strategy" class="scroll-mt-24">
+            <div class="mb-8">
+                <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center gap-2"><span>🎯</span> 七、实战落地防坑指南</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-t-indigo-500 hover-lift relative overflow-hidden group">
+                    <h3 class="font-bold text-xl text-slate-800 mb-3"><span class="mr-2">🚀</span>流量战术：广撒网与重金投流 ADS</h3>
+                    <p class="text-slate-600 text-sm mb-4">通过分析视频数据发现，百万播放量的爆款几乎100%打了“Ads”标签。</p>
+                    <div class="bg-indigo-50 p-3 rounded-lg text-sm text-indigo-800">
+                        <strong>执行方案：</strong>每月建联分发大量达人视频测款。一旦发现互动率（点赞/播放）超过 1% 的潜力视频，立刻开通投流放大销量，纯自然流是伪命题。
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-3xl shadow-sm border-t-4 border-t-emerald-500 hover-lift relative overflow-hidden group">
+                    <h3 class="font-bold text-xl text-slate-800 mb-3"><span class="mr-2">🎬</span>创意法则：制造震撼感与痛点测试</h3>
+                    <p class="text-slate-600 text-sm mb-4">沉浸式评测与夸张的情绪表达是提高完播率的关键。</p>
+                    <div class="bg-emerald-50 p-3 rounded-lg text-sm text-emerald-800">
+                        <strong>执行方案：</strong>视频前3秒必须留人。方案A：夸张感叹价格“Essa bolsa tá quase de graça (几乎免费)”。方案B：展示超大容量，把书本、雨伞全部塞进包内。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-12 text-center">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="mb-2 text-slate-300 font-semibold text-lg">MarketPulse 跨境出海数据与投流分析系统</p>
+            <p class="text-sm leading-relaxed max-w-2xl mx-auto">请将本 HTML 文件与提供的 4 个 `.mp4` 视频文件置于同一文件夹内，即可实现本地视频沉浸式全息播放。</p>
+        </div>
+    </footer>
+
+    <script>
+        // 核心：基于最新上传的高清大图和四段真实视频，完美映射底层数据
+        const productsData = [
+            {
+                id: 1, 
+                name: "极简百搭单肩托特包 (极致引流)", 
+                originalName: "BOLSA FEMININA ALÇA DE OMBRO LINDA BOLSA MODINHA",
+                price: "R$ 22.79 - R$ 24.08", sales: "27,817", revenue: "R$ 58.6万 (总)", rating: "4.3", icon: "👜",
+                audience: "下沉市场 / 追求极致低价的女性",
+                pros: ["价格震撼 (Quase de graça)", "款式百搭"], cons: ["无内衬廉价感", "肩带易断"],
+                insight: "基于数据抓取，达人 Ana Carolina 的视频爆了 290万播放！文案话术主打情绪价值：“这包几乎免费！”。利润极薄，强依赖巨量广告消耗（带 Ads 标签）铺开受众面，以量取胜。",
+                // 真实视频映射与真实数据提取
+                videoUrl: "af22c06d-fadd-47d6-9dd5-a32cf981649f.mp4", 
+                videoType: "情绪夸张表达 / 价格冲击流",
+                videoCaption: "Linda e MUITO barata! Essa bolsa tá quase de graça 😱",
+                views: "290.0万", likes: "2.65万", comments: "408", shares: "1%", isAds: true, creator: "Ana Carolina"
+            },
+            {
+                id: 2, 
+                name: "日系大容量防水帆布包 (沉浸式种草)", 
+                originalName: "Bolsa Impermeável Grande Feminina Estilo Japonês Harajuku",
+                price: "R$ 53.99 - R$ 58.15", sales: "11,100", revenue: "R$ 56.3万", rating: "4.4", icon: "🎒",
+                audience: "通勤族、学生党 / 极其看重装载量与防泼水功能",
+                pros: ["超级能装 (Muito espaçosa)", "隔层多", "防水"], cons: ["有轻微色差", "拉链做工一般"],
+                insight: "后台数据显示达人 Bia Carvalho 的视频狂砍 370万 播放量！最经典的“场景痛点展现”模版：POV视角，直观演示把厚书本、笔袋、水杯全部塞进包里，解决日常核心痛点，带货转化极高。",
+                videoUrl: "01915cf4-3051-47b5-9419-55e612ca2823.mp4",
+                videoType: "POV第一人称 / 沉浸式容量测评",
+                videoCaption: "E ainda bem q comprei... pov: vc foi Maria vai com as outras e comprou a tal bolsa japonesa 🎒✨",
+                views: "370.0万", likes: "7.97万", comments: "146", shares: "2.2%", isAds: true, creator: "Bia Carvalho"
+            },
+            {
+                id: 3, 
+                name: "经典Lorena结构定型包 (品质解说)", 
+                originalName: "A Queridinha Do Tik Tok Bolsa Tiracolo Feminina Lorena",
+                price: "R$ 39.90 - R$ 46.70", sales: "2,956", revenue: "R$ 11.6万", rating: "4.1", icon: "💼",
+                audience: "成熟职场女性 / 看重版型硬挺与质感",
+                pros: ["做工超棒 (Acabamento impecável)", "看起来显贵"], cons: ["运输压扁变形(死褶)", "尺寸偏小"],
+                insight: "达人 Drax indica 采用无真人出镜的方式，使用 AI 画外音（Voiceover）细致特写讲解包包的走线和细节质感。主打“如何用白菜价买到大牌做工”。适合打中端客单价的品质款产品。",
+                videoUrl: "6ebcf752-293d-4739-ba97-702df425613a.mp4",
+                videoType: "AI配音精讲 / 细节质感放大",
+                videoCaption: "essa bolsa é outro nível... Alguém me explica como uma bolsa nesse nível tá tão barata assim? Acabamento impecável! 🤎",
+                views: "4.21万", likes: "419", comments: "11", shares: "1.2%", isAds: false, creator: "Drax indica"
+            },
+            {
+                id: 4, 
+                name: "运动休闲双肩跨包套件 (Kit高转化)", 
+                originalName: "Bolsa de ombro feminina, kit com 2 mochilas, esportiva",
+                price: "R$ 36.00 - R$ 43.80", sales: "4,956", revenue: "R$ 19.7万", rating: "4.5", icon: "🏃‍♀️",
+                audience: "运动健身人群 / 追求机能风",
+                pros: ["附赠水杯套高性价比", "运动休闲百搭"], cons: ["材质单薄", "五金拉链不顺滑"],
+                insight: "达人 Greyce Feijão 通过 240万次播放量的投流视频，展示了该包完美适配健身水壶的功能（Oferta relâmpago）。Kit组货模式(买一得多)极大增加了视频开头的诱惑力，提升留存与点击率。",
+                videoUrl: "276b1bbf-2344-4620-b6e2-8f177123a0c3.mp4",
+                videoType: "功能使用演示 / 运动痛点解决",
+                videoCaption: "#bolsafeminina A bolsa esportiva viral do TikTok tá na oferta relâmpago por 34,00! 🤩🏃‍♀️",
+                views: "240.0万", likes: "1.02万", comments: "117", shares: "0.5%", isAds: true, creator: "Greyce Feijão"
+            }
+        ];
+
+        // Charts Logic
+        const ctxPrice = document.getElementById('priceBandChart').getContext('2d');
+        new Chart(ctxPrice, { type: 'doughnut', data: { labels: ['引流带 R$20-35', '利润带 R$35-60', '高客单 R$60-80+'], datasets: [{ data: [45, 40, 15], backgroundColor: ['#94a3b8', '#4f46e5', '#10b981'], borderWidth: 2, borderColor: '#fff' }] }, options: { responsive: true, maintainAspectRatio: false, cutout: '70%', plugins: { legend: { position: 'bottom' } } } });
+
+        const ctxChannel = document.getElementById('trafficChannelChart').getContext('2d');
+        new Chart(ctxChannel, { type: 'doughnut', data: { labels: ['短视频+达人带货 (53.8%)', '商品卡/自然搜索 (43.7%)', '商家自营素材 (2.5%)'], datasets: [{ data: [17142, 13911, 798], backgroundColor: ['#8b5cf6', '#3b82f6', '#cbd5e1'], borderWidth: 2, borderColor: '#fff' }] }, options: { responsive: true, maintainAspectRatio: false, cutout: '65%', plugins: { legend: { position: 'bottom', labels: {font: { family: "'Inter', sans-serif" }} } } } });
+
+        const ctxAds = document.getElementById('trafficAdsChart').getContext('2d');
+        new Chart(ctxAds, { type: 'doughnut', data: { labels: ['重金广告投流 ADS (42%)', '达人纯自然流试水 (58%)'], datasets: [{ data: [42, 58], backgroundColor: ['#f59e0b', '#10b981'], borderWidth: 2, borderColor: '#fff' }] }, options: { responsive: true, maintainAspectRatio: false, cutout: '65%', plugins: { legend: { position: 'bottom', labels: {font: { family: "'Inter', sans-serif" }} } } } });
+
+        const ctxSentiment = document.getElementById('sentimentChart').getContext('2d');
+        new Chart(ctxSentiment, { type: 'bar', data: { labels: ['"Linda"(好看)', '"Espaçosa"(能装)', '"Custo-benefício"(性价比)', '"Alça estourou"(断裂)', '"Sem forro"(无内衬)', '"Amassada"(压扁)'], datasets: [{ label: '热度', data: [120, 95, 80, -65, -50, -35], backgroundColor: (c) => c.dataset.data[c.dataIndex] > 0 ? '#10b981' : '#f43f5e', borderRadius: 4 }] }, options: { indexAxis: 'y', responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { grid: { color: '#f1f5f9' }, ticks: { callback: v => Math.abs(v) } }, y: { grid: { display: false } } } } });
+
+        const ctxRadar = document.getElementById('radarChart').getContext('2d');
+        new Chart(ctxRadar, { type: 'radar', data: { labels: ['视频颜值展示', '沉浸容量展示', '暴利承重测试', '防压包装', '高性价比/Kit模式', '促销情绪话术'], datasets: [{ data: [9.5, 9.5, 8.5, 8.0, 9.5, 9.0], backgroundColor: 'rgba(79, 70, 229, 0.2)', borderColor: '#4f46e5', pointBackgroundColor: '#4f46e5' }] }, options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { r: { ticks: { display: false, min: 0, max: 10 } } } } });
+
+        // Tab Logic
+        const tabs = document.querySelectorAll('#scenario-tabs button');
+        const contents = document.querySelectorAll('.scenario-content');
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => { t.classList.remove('tab-active', 'bg-f8fafc'); t.classList.add('text-slate-500', 'hover:bg-slate-50'); });
+                contents.forEach(c => { c.classList.add('hidden'); c.classList.remove('animate-fade-in'); });
+                tab.classList.add('tab-active'); tab.classList.remove('text-slate-500', 'hover:bg-slate-50');
+                const targetContent = document.getElementById(`scenario-${tab.getAttribute('data-target')}`);
+                targetContent.classList.remove('hidden');
+                void targetContent.offsetWidth; 
+                targetContent.classList.add('animate-fade-in');
+            });
+        });
+
+        // Product Details UI Logic with True Local Video Injection
+        const productListEl = document.getElementById('product-list');
+        const productDetailsEl = document.getElementById('product-details');
+
+        function renderProducts() {
+            productsData.forEach((p, index) => {
+                const btn = document.createElement('button');
+                btn.className = `flex items-center text-left gap-3 p-5 transition-all border-b border-slate-200 hover:bg-white w-full ${index === 0 ? 'product-item-active bg-white' : ''}`;
+                btn.innerHTML = `
+                    <div class="text-3xl bg-slate-100 rounded-full w-12 h-12 flex items-center justify-center shrink-0 shadow-inner">${p.icon}</div>
+                    <div class="overflow-hidden w-full">
+                        <div class="font-bold text-slate-800 text-sm truncate">${p.name}</div>
+                        <div class="text-xs text-slate-500 mt-1 flex justify-between w-full">
+                            <span class="font-semibold text-indigo-600">${p.price}</span> 
+                            <span class="text-amber-500 font-medium">${p.rating}⭐</span>
+                        </div>
+                    </div>
+                `;
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('#product-list button').forEach(b => { b.classList.remove('product-item-active', 'bg-white'); });
+                    btn.classList.add('product-item-active', 'bg-white');
+                    showProductDetails(p);
+                });
+                productListEl.appendChild(btn);
+            });
+            showProductDetails(productsData[0]);
+        }
+
+        function showProductDetails(product) {
+            // Real Ads Badge based on data
+            const adsTag = product.isAds ? `<div class="bg-amber-500 text-amber-950 text-[10px] font-bold px-2 py-0.5 rounded inline-block shadow-sm">🛒 Ads / Patrocinado (投流放量)</div>` : `<div class="bg-emerald-500 text-emerald-950 text-[10px] font-bold px-2 py-0.5 rounded inline-block shadow-sm">🌿 Orgânico (未投流跑出)</div>`;
+
+            productDetailsEl.innerHTML = `
+                <div class="animate-fade-in h-full flex flex-col md:flex-row gap-6 lg:gap-8">
+                    
+                    <!-- 左侧：图文数据剖析 -->
+                    <div class="flex-1 flex flex-col space-y-4">
+                        <div>
+                            <h3 class="text-xl font-bold text-slate-800 flex items-center gap-2 leading-tight">${product.icon} ${product.name}</h3>
+                            <p class="text-[11px] text-slate-400 mt-1 font-mono break-all line-clamp-1">${product.originalName}</p>
+                            <div class="flex flex-wrap gap-2 mt-3">
+                                <span class="bg-slate-100 text-slate-600 text-xs px-3 py-1 rounded-md font-semibold border border-slate-200">全量销售: ${product.sales}</span>
+                                <span class="bg-amber-50 text-amber-600 text-xs px-3 py-1 rounded-md font-semibold border border-amber-100">评分: ${product.rating}⭐</span>
+                            </div>
+                        </div>
+
+                        <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                            <h4 class="font-bold text-slate-700 text-sm mb-2">🎯 买家痛爽点分析</h4>
+                            <p class="text-slate-600 text-[11px] mb-3 font-medium">受众画像: ${product.audience}</p>
+                            <div class="flex flex-col gap-2">
+                                <div class="bg-emerald-50 p-2 rounded text-xs text-emerald-800 border border-emerald-100">
+                                    <strong class="text-emerald-600">👍 高频好评:</strong> ${product.pros.join(' / ')}
+                                </div>
+                                <div class="bg-rose-50 p-2 rounded text-xs text-rose-800 border border-rose-100">
+                                    <strong class="text-rose-600">👎 差评风险:</strong> ${product.cons.join(' / ')}
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-gradient-to-r from-indigo-50 to-blue-50 p-5 rounded-xl border border-indigo-100 mt-auto shadow-sm">
+                            <h4 class="font-bold text-indigo-900 text-sm mb-2 flex items-center gap-1"><span>💡</span> 真实视频爆量策略拆解</h4>
+                            <p class="text-sm text-indigo-800 leading-relaxed">${product.insight}</p>
+                            <p class="text-xs font-bold text-indigo-600 mt-3 bg-white/60 inline-block px-3 py-1.5 rounded-lg border border-indigo-200">▶ 拆解流派: ${product.videoType}</p>
+                        </div>
+                    </div>
+
+                    <!-- 右侧：真实 TikTok 视频全息投影仪 -->
+                    <div class="w-full md:w-[300px] shrink-0 flex flex-col items-center">
+                        <div class="relative w-full aspect-[9/16] bg-slate-900 rounded-[2.5rem] overflow-hidden shadow-2xl border-[6px] border-slate-800 flex items-center justify-center">
+                            
+                            <!-- HTML5 Video 挂载点 -->
+                            <!-- 根据数据，精准绑定了您上传的 4 个 .mp4 文件名 -->
+                            <video class="absolute top-0 left-0 w-full h-full object-cover" 
+                                   autoplay loop muted playsinline controlsList="nodownload">
+                                <source src="${product.videoUrl}" type="video/mp4">
+                                <p class="text-white text-xs p-4 text-center z-50">如果视频黑屏，请确保 <strong class="text-amber-400">${product.videoUrl}</strong> 与此 HTML 处于同一电脑文件夹中。</p>
+                            </video>
+
+                            <!-- 底部阴影防黑遮罩 -->
+                            <div class="absolute inset-0 bg-gradient-to-b from-black/10 via-transparent to-black/80 pointer-events-none"></div>
+
+                            <!-- 右侧真实互动数据面板 -->
+                            <div class="absolute right-3 bottom-24 flex flex-col gap-4 text-white items-center drop-shadow-md pointer-events-none">
+                                <div class="flex flex-col items-center gap-1"><span class="text-3xl drop-shadow text-rose-500">❤️</span><span class="text-[11px] font-bold">${product.likes}</span></div>
+                                <div class="flex flex-col items-center gap-1"><span class="text-3xl drop-shadow">💬</span><span class="text-[11px] font-bold">${product.comments}</span></div>
+                                <div class="flex flex-col items-center gap-1"><span class="text-3xl drop-shadow">🔗</span><span class="text-[11px] font-bold">${product.shares}</span></div>
+                                <div class="w-10 h-10 rounded-full bg-slate-800 border-2 border-white mt-2 overflow-hidden flex items-center justify-center text-sm shadow-lg animate-[spin_4s_linear_infinite]">🎵</div>
+                            </div>
+
+                            <!-- 底部真实视频达人与文案信息 -->
+                            <div class="absolute left-4 bottom-5 right-16 text-white z-10 flex flex-col items-start gap-1.5 pointer-events-none">
+                                <p class="text-sm font-bold drop-shadow-md tracking-wide">@${product.creator}</p>
+                                <p class="text-[11px] leading-snug line-clamp-3 drop-shadow-md text-slate-100 font-medium">${product.videoCaption}</p>
+                                <div class="flex items-center gap-2 mt-1">
+                                    ${adsTag}
+                                    <span class="bg-black/50 text-white text-[10px] px-2 py-0.5 rounded font-mono">▶ 播放量 ${product.views}</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-4 w-full bg-slate-100 p-3 rounded-xl border border-slate-200 text-center">
+                            <p class="text-[10px] text-slate-500 font-medium uppercase tracking-widest mb-1">🔗 当前加载的本地视频文件</p>
+                            <p class="text-xs text-slate-800 font-mono font-bold break-all">${product.videoUrl}</p>
+                        </div>
+                    </div>
+
+                </div>
+            `;
+        }
+
+        // Init App
+        renderProducts();
+
+    </script>
+</body>
+</html>
